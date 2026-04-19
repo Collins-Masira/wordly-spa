@@ -1,0 +1,182 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* =========================
+   BODY (DEEP BLACK THEME)
+========================= */
+body {
+  background: #0a0a0a;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e5e5e5;
+  overflow-x: hidden;
+}
+
+/* subtle grid glow effect */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+.container {
+  width: 90%;
+  max-width: 600px;
+  background: #111111;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.05);
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* =========================
+   TITLE
+========================= */
+h1 {
+  color: #ffffff;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* =========================
+   FORM
+========================= */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* INPUT FIELD */
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #1a1a1a;
+  color: #fff;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  border-color: #00ffff;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.25);
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #00ffff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #00cfcf;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,255,255,0.2);
+}
+
+/* =========================
+   RESULT BOX
+========================= */
+#result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #151515;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+  text-align: left;
+  transition: 0.3s ease;
+}
+
+#result h2 {
+  color: #00ffff;
+  margin-bottom: 10px;
+}
+
+#result p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+#error-message {
+  margin-top: 10px;
+  color: #ff4d4d;
+  font-weight: 500;
+}
+
+.hidden {
+  display: none;
+}
+
+/* =========================
+   SAVED WORDS
+========================= */
+h2 {
+  margin-top: 25px;
+  color: #fff;
+}
+
+#saved-words {
+  list-style: none;
+  margin-top: 10px;
+}
+
+#saved-words li {
+  background: #1a1a1a;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 3px solid #00ffff;
+  transition: 0.2s ease;
+  color: #e5e5e5;
+}
+
+#saved-words li:hover {
+  transform: translateX(5px);
+  background: #202020;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
